@@ -1,0 +1,11 @@
+name: OblivionPowers
+version: '${version}'
+main: me.oblivion.powers.OblivionPowers
+api-version: '1.21'
+author: sudais605
+description: Custom 10 Oblivions Minecraft SMP plugin
+
+commands:
+  oblivions:
+    description: View information about the Oblivions.
+    usage: /oblivions
