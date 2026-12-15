@@ -1,0 +1,5 @@
+# Oblivion Powers configuration
+# More settings will be added as systems are implemented.
+
+settings:
+  debug: false
